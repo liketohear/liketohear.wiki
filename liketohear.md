@@ -52,9 +52,14 @@ Install the control app on your Raspberry Pi.
 > git clone https://github.com/liketohear/liketohear
 1. Navigate to the folder
 > cd liketohear/resourcers
-1. Execute start.sh
+1. Execute start.sh (please note: DON'T execute as root, means do NOT use "sudo")
 > ./start.sh
 1. Confirm restarting the Raspberry Pi
+
+## Use the app-control
+1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
+2. Open your Browser and connect to the webapp
+> http://172.24.1.1
 
 ## Latency
 The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
