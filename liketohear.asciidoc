@@ -1,29 +1,33 @@
 # A framework for self-fitting of hearingaid-prototype in field research 
 ## Hardware list
 
-The Hardware list is taken over from A mobile hearing aid prototype based on openMHA [link](https://github.com/m-r-s/hearingaid-prototype/wiki#hardware-list)
+The Hardware list is taken over from [A mobile hearing aid prototype based on openMHA] (https://github.com/m-r-s/hearingaid-prototype/wiki#hardware-list)
 1. Roland CS-10EM Binaural Microphones/Earphones ~100€ (not produced anymore)
 1. Semi-custom pre-amplifier design based on ELV circuit with 36dB amplification ~35€
 1. Audioinjector.net (stereo) £17.50(w/o shipping) ~20€ 
 1. Raspberry Pi 3 model B ~35€
-1. SanDisk Ultra 32Gb microSDHC UHS-I card ~20€
+1. SanDisk Ultra min. 8Gb microSDHC UHS-I card ~10€
 1. Intenso Powerbank Q10000 ~15€
 1. Bluetooth controller 8BitDo ZERO ~10€
 1. Belt bag ~15€
+1. USB stick 8GB ~5€
 1. Total: approximately 250€ plus shipping
 
 ## Warning and disclaimer
-
-
-First, a few words of warning:
+First, a few words of warning://
 Hearing aids are medical products! You use these instructions and the software at you own risk. The described device can produce very high sound levels. Exposure to high sound levels can permanently damage your hearing! You are responsible for the configuration of the device and the protection of your hearing.
-Please read about the consequences of noise induced hearing loss before proceeding to the fun part: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
+Please read about the consequences of noise induced hearing loss before proceeding to the fun part: (https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Image download
 SD-card image (version 2.0)
-Download-Link: https://github.com/m-r-s/hearingaid-prototype/wiki/Image
+[Download-Link] https://github.com/m-r-s/hearingaid-prototype/wiki/Image//
 More infos and images: https://github.com/m-r-s/hearingaid-prototype/wiki/Image
 Marc René Schädler signs the released images with GPG. The signatures can be found in the repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
+
+## Control app installation
+Install the control app on your Raspberry Pi. 
+1. Connect your Raspberry Pi to the internet. 
+1. Clone the like liketohear-directory to 
 
 
 ## Quick start
