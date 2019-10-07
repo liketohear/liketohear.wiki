@@ -59,7 +59,7 @@ Install the control app on your Raspberry Pi.
 ## Use the app-control
 1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
 2. Open your Browser and connect to the webapp
-> http://172.24.1.1
+> http://172.24.1.1:8888
 
 ## Latency
 The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
