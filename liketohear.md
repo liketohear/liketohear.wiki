@@ -37,9 +37,9 @@ Connect the hardware according to the image
 * Carefully plug-in the in-ear headphones
 * Take out the headphones immediately if you feel uncomfortable
 * Experience an altered perception of sound
-Defaults
-The default wifi-password is "openmha-wifi".
-The default ssh user name is "pi" and the default password is "openmha".
+* Defaults
+** The default wifi-password is "openmha-wifi".
+ * The default ssh user name is "pi" and the default password is "openmha".
 The default openMHA configuration includes:
 Multi-band dynamic compression
 The default calibration assumes a pre-amplification of 36 dB. The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL. The simple default openMHA configuration loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
