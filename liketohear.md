@@ -14,13 +14,13 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. Total: approximately 250€ plus shipping
 
 ## Warning and disclaimer
-First, a few words of warning://
+First, a few words of warning:
 Hearing aids are medical products! You use these instructions and the software at you own risk. The described device can produce very high sound levels. Exposure to high sound levels can permanently damage your hearing! You are responsible for the configuration of the device and the protection of your hearing.
 Please read about the consequences of noise induced hearing loss before proceeding to the fun part: (https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Image download
 SD-card image (version 2.0)
-[Download-Link] https://github.com/m-r-s/hearingaid-prototype/wiki/Image//
+[Download-Link] (https://github.com/m-r-s/hearingaid-prototype/wiki/Image)
 More infos and images: https://github.com/m-r-s/hearingaid-prototype/wiki/Image
 Marc René Schädler signs the released images with GPG. The signatures can be found in the repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 
