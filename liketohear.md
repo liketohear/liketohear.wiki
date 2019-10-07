@@ -23,17 +23,6 @@ SD-card image (version 2.0): https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W
 More infos and images: https://github.com/m-r-s/hearingaid-prototype/wiki/Image
 Marc René Schädler signs the released images with GPG. The signatures can be found in the repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 
-## Control app installation
-Install the control app on your Raspberry Pi. 
-1. Connect your Raspberry Pi to the internet. 
-1. Clone the like liketohear-directory 
-> git clone https://github.com/liketohear/liketohear
-1. Navigate to the folder
-> cd liketohear/resourcers
-1. Execute start.sh
-> ./start.sh
-
-
 ## Quick start
 (see Detailed quick start for a more detailed description)
 Connect the hardware according to the image
@@ -55,21 +44,25 @@ The default openMHA configuration includes:
 Multi-band dynamic compression
 The default calibration assumes a pre-amplification of 36 dB. The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL. The simple default openMHA configuration loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
 
-## Set everything up from scratch
-If you don't want to use the pre-configured SD-card image or if you want to know what has been done to create it, please read the Instructions.
-
-## Configuration of the hearing aid
-Welcome to the world of hearing aids!
-We will have to solve (or should recognize) some very typical problems before you can really "use" the device. This includes the calibration of the microphones and loudspeakers, the processing latency, the limitations due to feedback, and finally the individualization, i.e., "fitting" to a specific hearing profile.
-
-## Calibration
-The goal of calibrating the setup is to achieve an agreement between physical values and internal values of sound pressure level (SPL). It is mainly required to correctly determine which sound levels can be heard by the prospective user, and which cannot.
+## Control app installation
+Install the control app on your Raspberry Pi. 
+1. Connect your Raspberry Pi to the internet. 
+1. Clone the like liketohear-directory into the first layer of your Raspberry file system. 
+> git clone https://github.com/liketohear/liketohear
+1. Navigate to the folder
+> cd liketohear/resourcers
+1. Execute start.sh
+> ./start.sh
+1. Confirm restarting the Raspberry Pi
 
 ###Latency
 The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
 
 ## Feedback
 Feedback is the portion of an emitted signal which is recorded by the microphones. It mainly depends on the acoustical paths from the loudspeaker to the microphone, i.e., on the physical connection between both. If feedback-times-amplification exceeds 100% for a certain frequency, the amplitude diverges which results in a loud and unpleasant tone. Hence, feedback limits the maximum amplification.
+
+## Calibration
+The goal of calibrating the setup is to achieve an agreement between physical values and internal values of sound pressure level (SPL). It is mainly required to correctly determine which sound levels can be heard by the prospective user, and which cannot.
 
 ## Fitting
 Hearing impairment is very individual. This requires fitting the provided amplification to the individual hearing profile. Excessive compression makes the distinction of soft and loud sounds difficult and also can affect speech intelligibility.
