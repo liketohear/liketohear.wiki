@@ -1,8 +1,6 @@
 # A framework for self-fitting of hearingaid-prototype in field research 
 ## Hardware list
 
-[GitHub Pages](https://pages.github.com/)
-
 The Hardware list is taken over from [A mobile hearing aid prototype based on openMHA] (https://github.com/m-r-s/hearingaid-prototype/wiki#hardware-list)
 1. Roland CS-10EM Binaural Microphones/Earphones ~100€ (not produced anymore)
 1. Semi-custom pre-amplifier design based on ELV circuit with 36dB amplification ~35€
