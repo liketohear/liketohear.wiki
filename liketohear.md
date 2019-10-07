@@ -26,17 +26,17 @@ Marc René Schädler signs the released images with GPG. The signatures can be f
 ## Quick start
 (see Detailed quick start for a more detailed description)
 Connect the hardware according to the image
-Turn fully to the right all knobs of the sound card
-Download, extract, and copy the image to the SD card
-Make sure that you don't wear the headphones!
-Boot the hardware
-Wait a minute (the first boot takes a bit longer)
-The new default configuration (starting from version 0.3) will measure the feedback path with a loud noise on every boot (cf. Feedback)
-Wait 30 seconds after the noise stopped
-Try carefully if the loudspeakers of the headphones produce sound
-Carefully plug-in the in-ear headphones
-Take out the headphones immediately if you feel uncomfortable
-Experience an altered perception of sound
+* Turn fully to the right all knobs of the sound card
+* Download, extract, and copy the image to the SD card
+* Make sure that you don't wear the headphones!
+* Boot the hardware
+* Wait a minute (the first boot takes a bit longer)
+* The new default configuration (starting from version 0.3) will measure the feedback path with a loud noise on every boot (cf. Feedback)
+* Wait 30 seconds after the noise stopped
+* Try carefully if the loudspeakers of the headphones produce sound
+* Carefully plug-in the in-ear headphones
+* Take out the headphones immediately if you feel uncomfortable
+* Experience an altered perception of sound
 Defaults
 The default wifi-password is "openmha-wifi".
 The default ssh user name is "pi" and the default password is "openmha".
@@ -46,6 +46,7 @@ The default calibration assumes a pre-amplification of 36 dB. The sound card is 
 
 ## Control app installation
 Install the control app on your Raspberry Pi. 
+1. Plug in your USB-stick (otherwise the app won't work)
 1. Connect your Raspberry Pi to the internet. 
 1. Clone the like liketohear-directory into the first layer of your Raspberry file system. 
 > git clone https://github.com/liketohear/liketohear
@@ -55,7 +56,7 @@ Install the control app on your Raspberry Pi.
 > ./start.sh
 1. Confirm restarting the Raspberry Pi
 
-###Latency
+## Latency
 The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
 
 ## Feedback
