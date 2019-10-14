@@ -65,3 +65,12 @@ Default password "openmha-wifi"
 2. Open your Browser and connect to the webapp by typing the URL into the address line:
 > http://172.24.1.1:8888
 
+3. Create your user-ID to log in
+
+4. Use the GUI control
+Change position of the orange circle to alter the sound:
+> up: louder
+> left: emphasis on lower frequencies
+> right: emphasis on higher frequencies
+> "reset"-button: repeats the measurement of the feedback path
+> "active"-button: off: stops amplification
