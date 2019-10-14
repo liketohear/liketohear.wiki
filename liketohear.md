@@ -19,7 +19,7 @@ Hearing aids are medical products! You use these instructions and the software a
 Please read about the consequences of noise induced hearing loss before proceeding to the fun part: (https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Image download and installation
-The #liketohear installation is to be done in two steps:
+The #liketohear installation needs to be done in two steps:
 1. Download and install [SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz). The image includes with the Linux-Distribution Raspbian 7 with the Stretch release and the [openMHA version 4.8.1.](https://github.com/HoerTech-gGmbH/openMHA/releases/tag/v4.8.1)
 1. Boot SD-card, download and install [#liketohear web app control and logging extensions](https://github.com/liketohear/liketohear). 
 
