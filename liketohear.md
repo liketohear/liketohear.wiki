@@ -23,7 +23,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 More infos and images you find [here](https://github.com/m-r-s/hearingaid-prototype/wiki/Image) 
 
-Marc René Schädler signs the released images with GPG. The signatures can be found in the repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
+Marc René Schädler signs the released images with GPG. The signatures can be found in the [repository](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 
 ## Quick start
 (see Detailed quick start for a more detailed description)
