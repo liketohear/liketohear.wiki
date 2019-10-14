@@ -18,14 +18,12 @@ First, a few words of warning:
 Hearing aids are medical products! You use these instructions and the software at you own risk. The described device can produce very high sound levels. Exposure to high sound levels can permanently damage your hearing! You are responsible for the configuration of the device and the protection of your hearing.
 Please read about the consequences of noise induced hearing loss before proceeding to the fun part: (https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
-## Image download
-[SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz)
+## Image download and installation
+The #liketohear installation is to be done in two steps:
+1. Download and install [SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz) of "A mobile hearing aid prototype based on openMHA".
+1. Boot SD-card, download and install #liketohear extensions inclusive app. 
 
-More infos and images you find [here](https://github.com/m-r-s/hearingaid-prototype/wiki/Image) 
-
-Marc René Schädler signs the released images with GPG. The signatures can be found in the [repository](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
-
-## Quick start
+## Installation SD-card image
 (see Detailed quick start for a more detailed description)
 Connect the hardware according to the image
 * Turn fully to the right all knobs of the sound card
@@ -46,11 +44,11 @@ Connect the hardware according to the image
   * Multi-band dynamic compression
     * The default calibration assumes a pre-amplification of 36 dB. The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL. The simple default openMHA configuration loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
 
-## Control app installation
-Install the control app on your Raspberry Pi:
+## Installation #liketohear extensions
+Install the #liketohear extensions and control app on your Raspberry Pi:
 1. Plug in your USB-stick (otherwise the app won't work)
 1. Connect your Raspberry Pi to the internet. 
-1. Clone the like liketohear-directory into the first layer of your Raspberry file system:
+1. Clone the liketohear-directory from github into the first layer of your Raspberry file system:
 > git clone https://github.com/liketohear/liketohear
 1. Navigate to the folder
 > cd liketohear/resourcers
@@ -65,17 +63,6 @@ Default WLAN SSID "openMHA-wifi"
 
 Default password "openmha-wifi"
 
-2. Open your Browser and connect to the webapp
+2. Open your Browser and connect to the webapp by typing the URL into the address line:
 > http://172.24.1.1:8888
 
-## Latency
-The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
-
-## Feedback
-Feedback is the portion of an emitted signal which is recorded by the microphones. It mainly depends on the acoustical paths from the loudspeaker to the microphone, i.e., on the physical connection between both. If feedback-times-amplification exceeds 100% for a certain frequency, the amplitude diverges which results in a loud and unpleasant tone. Hence, feedback limits the maximum amplification.
-
-## Calibration
-The goal of calibrating the setup is to achieve an agreement between physical values and internal values of sound pressure level (SPL). It is mainly required to correctly determine which sound levels can be heard by the prospective user, and which cannot.
-
-## Fitting
-Hearing impairment is very individual. This requires fitting the provided amplification to the individual hearing profile. Excessive compression makes the distinction of soft and loud sounds difficult and also can affect speech intelligibility.
