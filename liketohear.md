@@ -20,7 +20,9 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 ## Image download
 [SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz)
-More infos and images: https://github.com/m-r-s/hearingaid-prototype/wiki/Image 
+
+More infos and images you find [here](https://github.com/m-r-s/hearingaid-prototype/wiki/Image) 
+
 Marc René Schädler signs the released images with GPG. The signatures can be found in the repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 
 ## Quick start
