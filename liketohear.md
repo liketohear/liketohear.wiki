@@ -20,11 +20,11 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 ## Image download and installation
 The #liketohear installation is to be done in two steps:
-1. Download and install [SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz) of "A mobile hearing aid prototype based on openMHA".
+1. Download and install [SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz). The image includes a Raspberry Pi operating system image with "A mobile hearing aid prototype based on openMHA".
 1. Boot SD-card, download and install #liketohear extensions inclusive app. 
 
 ## Installation SD-card image
-(See [Detailed quick start] of Marc René Schädler (https://github.com/m-r-s/hearingaid-prototype/wiki/Detailed-quick-start) for a more detailed description)
+[This resource](https://www.raspberrypi.org/documentation/installation/installing-images/) explains how to install the Raspberry Pi operating system image on an SD card. 
 Connect the hardware according to the image
 * Turn fully to the right all knobs of the sound card
 * Download, extract, and copy the image to the SD card
