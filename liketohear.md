@@ -24,7 +24,7 @@ The #liketohear installation is to be done in two steps:
 1. Boot SD-card, download and install #liketohear extensions inclusive app. 
 
 ## Installation SD-card image
-(see [Detailed quick start](https://github.com/m-r-s/hearingaid-prototype/wiki/Detailed-quick-start) for a more detailed description)
+(See [Detailed quick start] of Marc René Schädler (https://github.com/m-r-s/hearingaid-prototype/wiki/Detailed-quick-start) for a more detailed description)
 Connect the hardware according to the image
 * Turn fully to the right all knobs of the sound card
 * Download, extract, and copy the image to the SD card
