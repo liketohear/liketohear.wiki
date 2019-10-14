@@ -24,10 +24,9 @@ The #liketohear installation needs to be done in two steps:
 1. Boot SD-card, download and install [#liketohear web app control and logging extensions](https://github.com/liketohear/liketohear). 
 
 ## Installation SD-card image
-[This resource](https://www.raspberrypi.org/documentation/installation/installing-images/) explains how to install the Raspberry Pi operating system image on an SD card. 
 Connect the hardware according to the image
 * Turn fully to the right all knobs of the sound card
-* Download, extract, and copy the image to the SD card
+* Download, extract, and copy the image to the SD card ([This resource](https://www.raspberrypi.org/documentation/installation/installing-images/) explains how to install the downloaded SD-card-image on the SD-card.)
 * Make sure that you don't wear the headphones!
 * Boot the hardware
 * Wait a minute (the first boot takes a bit longer)
