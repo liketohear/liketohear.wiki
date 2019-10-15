@@ -69,7 +69,7 @@ Default password "openmha-wifi"
 
 4. Use the GUI control
 
-Change position of the orange circle to alter the sound
+Change position of the orange circle to alter the sound:
 
 louder:
 > up 
@@ -80,8 +80,8 @@ emphasis on lower frequencies:
 emphasis on higher frequencies:
 > right
 
-repeat measurement of the feedback path:
+Repeat measurement of the feedback path:
 > "reset"-button
 
-stop amplification:
+Stop amplification:
 > "active"-button: off
