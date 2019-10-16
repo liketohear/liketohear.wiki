@@ -1,4 +1,4 @@
-# A framework for self-fitting of hearingaid-prototype in field research 
+# A framework for self-fitting of hearingaid-prototype for field research 
 ## Hardware list
 
 ![Image](https://user-images.githubusercontent.com/40722995/66909724-8b128a80-f00d-11e9-96f3-26e254706eea.jpg)
@@ -10,7 +10,6 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. Raspberry Pi 3 model B ~35€
 1. SanDisk Ultra min. 8Gb microSDHC UHS-I card ~10€
 1. Intenso Powerbank Q10000 ~15€
-1. Bluetooth controller 8BitDo ZERO ~10€
 1. Belt bag ~15€
 1. USB stick 8GB ~5€
 1. Total: approximately 250€ plus shipping
