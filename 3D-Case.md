@@ -1,0 +1,1 @@
+Find the beta version of the 3d files for printing [here](https://github.com/liketohear/liketohear-3dcase)
