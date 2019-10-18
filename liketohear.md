@@ -5,7 +5,7 @@
 
 The Hardware list is taken over from [A mobile hearing aid prototype based on openMHA](https://github.com/m-r-s/hearingaid-prototype/wiki#hardware-list) (plus USB-stick)
 1. Roland CS-10EM Binaural Microphones/Earphones ~100€ (not produced anymore)
-1. Semi-custom pre-amplifier design based on ELV circuit with 36dB amplification ~35€
+1. [Semi-custom pre-amplifier design](https://github.com/m-r-s/hearingaid-prototype/wiki/Pre-amplifier) based on ELV circuit with 36dB amplification ~35€
 1. Audioinjector.net (stereo) £17.50(w/o shipping) ~20€ 
 1. Raspberry Pi 3 model B ~35€
 1. SanDisk Ultra min. 8Gb microSDHC UHS-I card ~10€
