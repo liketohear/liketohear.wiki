@@ -1,2 +1,3 @@
 There is to be done:
-* image with openMHA and liketohear extension not forked from hearingaid-prototype
+* independent minimal image with openMHA and liketohear extension
+* bugfix: disconnecting control when control device is on standby
