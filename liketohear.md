@@ -4,12 +4,12 @@
 ![Image](https://user-images.githubusercontent.com/40722995/66909724-8b128a80-f00d-11e9-96f3-26e254706eea.jpg)
 
 The Hardware list is taken over from [A mobile hearing aid prototype based on openMHA](https://github.com/m-r-s/hearingaid-prototype/wiki#hardware-list) (plus USB-stick)
-1. Roland CS-10EM Binaural Microphones/Earphones ~100€ (not produced anymore)
-1. [Semi-custom pre-amplifier design](https://github.com/m-r-s/hearingaid-prototype/wiki/Pre-amplifier) based on ELV circuit with 36dB amplification ~35€
-1. Audioinjector.net (stereo) £17.50(w/o shipping) ~20€ 
-1. Raspberry Pi 3 model B ~35€
-1. SanDisk Ultra min. 8Gb microSDHC UHS-I card ~10€
-1. Intenso Powerbank Q10000 ~15€
+1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€ (not produced anymore) 
+1. [Semi-custom pre-amplifier design](https://github.com/m-r-s/hearingaid-prototype/wiki/Pre-amplifier) based on [ELV circuit](https://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) with 36dB amplification ~35€
+1. [Audioinjector.net](http://www.audioinjector.net/rpi-hat) (stereo) £17.50(w/o shipping) [~20€](http://shop.audioinjector.net/detail/sound_card/Stereo+Raspberry+pi+sound+card)
+1. [Raspberry Pi 3 model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ~35€
+1. [SanDisk Ultra 32Gb microSDHC UHS-I](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) card ~20€
+1. [Intenso Powerbank Q10000](http://intenso.de/produkte_en.php?kategorie=32&&produkt=1481791802) ~15€
 1. Belt bag ~15€
 1. USB stick 8GB ~5€
 1. Total: approximately 250€ plus shipping
