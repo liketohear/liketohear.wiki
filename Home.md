@@ -4,9 +4,6 @@
 <img src="https://user-images.githubusercontent.com/40722995/66923306-d4bc9e80-f028-11e9-8f9a-f6e8236fe91b.jpg" width=95%>
 
 ## Hardware list
-
-<img src="https://user-images.githubusercontent.com/40722995/66909724-8b128a80-f00d-11e9-96f3-26e254706eea.jpg" width=80%>
-
 The Hardware list is taken over from [A mobile hearing aid prototype based on openMHA](https://github.com/m-r-s/hearingaid-prototype/wiki#hardware-list) (plus USB-stick)
 1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€ (not produced anymore) 
 1. [Semi-custom pre-amplifier design](https://github.com/m-r-s/hearingaid-prototype/wiki/Pre-amplifier) based on [ELV circuit](https://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) with 36dB amplification ~35€
@@ -17,6 +14,7 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. Belt bag ~15€
 1. USB stick 8GB ~5€
 1. Total: approximately 250€ plus shipping
+
 
 ## Warning and disclaimer
 First, a few words of warning:
