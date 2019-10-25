@@ -67,7 +67,7 @@ Default password "openmha-wifi"
 > http://172.24.1.1:8888
 
 3. Create your user-ID to log in
-![Image](https://user-images.githubusercontent.com/10296132/67571065-51d7ca00-f733-11e9-92dd-4f06c5e00a91.jpg{ width=10% })
+<img src="https://user-images.githubusercontent.com/10296132/67571065-51d7ca00-f733-11e9-92dd-4f06c5e00a91.jpg" width="48">
 
 4. Use the GUI control
 
