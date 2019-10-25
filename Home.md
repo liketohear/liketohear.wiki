@@ -71,10 +71,9 @@ Default password "openmha-wifi"
 
 4. Use the GUI control
 
-Change position of the orange circle to alter the sound: 
-
 <img src="https://user-images.githubusercontent.com/10296132/67571065-51d7ca00-f733-11e9-92dd-4f06c5e00a91.jpg" width="300">
 
+Change position of the orange circle to alter the sound: 
 
 louder:
 > up 
