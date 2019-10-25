@@ -1,7 +1,7 @@
 # A framework for self-fitting of hearingaid-prototype for field research 
 
 
-<img src="https://user-images.githubusercontent.com/40722995/66923306-d4bc9e80-f028-11e9-8f9a-f6e8236fe91b.jpg width=95%>
+<img src="https://user-images.githubusercontent.com/40722995/66923306-d4bc9e80-f028-11e9-8f9a-f6e8236fe91b.jpg" width=95%>
 
 ## Hardware list
 
