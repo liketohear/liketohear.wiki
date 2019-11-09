@@ -54,9 +54,9 @@ Install the #liketohear extensions and control app on your Raspberry Pi:
 1. Clone the liketohear-directory from github into the first layer of your Raspberry file system:
 > git clone https://github.com/liketohear/liketohear
 4. Navigate to the folder
-> cd liketohear/resourcers
+> cd liketohear/resources
 5. Execute start.sh (please note: DON'T execute as root, means do NOT use "sudo")
-> ./start.sh
+> ./install.sh
 6. Confirm restarting the Raspberry Pi
 
 ## Use the app-control
