@@ -92,3 +92,17 @@ Repeat measurement of the feedback path:
 
 Stop amplification:
 > "active"-button: off
+
+## Change the installation
+1. The installation is protected. This is done by an overlay. If you want to change anything at the installation you must first "unlock" this protection. When typing
+> overlayctl status
+You will get this output:
+> overlayctl enabled
+To disable the overlay you need that command:
+> sudo overlay disable
+and reboot
+> sudo reboot
+Then the command 
+> ovelayctl status
+gives following output:
+> overlay disabled 
