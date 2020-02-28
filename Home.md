@@ -12,7 +12,7 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. [SanDisk Ultra 32Gb microSDHC UHS-I](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) card ~20€
 1. [Intenso Powerbank Q10000](http://intenso.de/produkte_en.php?kategorie=32&&produkt=1481791802) ~15€
 1. Belt bag ~15€
-1. USB stick 8GB ~5€
+1. USB stick: SanDisk Cruzer Fit USB 8GB ~5€
 1. Total: approximately 250€ plus shipping
 
 <img src="https://user-images.githubusercontent.com/40722995/66909724-8b128a80-f00d-11e9-96f3-26e254706eea.jpg" width=80%>
