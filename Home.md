@@ -15,7 +15,7 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. USB stick: SanDisk Cruzer Fit USB 8GB ~5€
 1. Total: approximately 250€ plus shipping
 
-<img src="https://user-images.githubusercontent.com/40722995/66909724-8b128a80-f00d-11e9-96f3-26e254706eea.jpg" width=80%>
+<img src="https://user-images.githubusercontent.com/10296132/103158804-75c4ee80-47c2-11eb-974d-b154d96e24b3.jpg" width=80%>
 
 ## Warning and disclaimer
 First, a few words of warning:
