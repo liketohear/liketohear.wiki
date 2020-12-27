@@ -31,7 +31,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 * Put the SD-Card in your Raspberry Pi Model 3 and boot (username: pi. password: like2hear)
 * connect your smartphone to the raspberry wifi (SSID: liketohear-4, password: liketohear-4)
 * open browser and type http://172.24.1.1:8888
-* this installation version doesn't need to be shutdown properly, power connection can be unplugged (overlay is activated, see below how to deactivate overlay)
+* this installation version doesn't need to be shutdown properly, power connection can just be unplugged without damaging the installation (overlay is activated, see below how to deactivate overlay for modifications)
 
 OR (unstable app connection)
 
@@ -62,8 +62,8 @@ Connect the hardware according to the image
 * Take out the headphones immediately if you feel uncomfortable
 * Experience an altered perception of sound
 * Defaults
-  * The default wifi-password is "openmha-wifi".
-  * The default ssh user name is "pi" and the default password is "openmha".
+  * The default wifi-password is "like2hear-wifi-4".
+  * The default ssh user name is "pi" and the default password is "like2hear".
   * The default openMHA configuration includes:
   * Multi-band dynamic compression
     * The default calibration assumes a pre-amplification of 36 dB. The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL. The simple default openMHA configuration loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
