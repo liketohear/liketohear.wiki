@@ -31,6 +31,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 * Put the SD-Card in your Raspberry Pi Model 3 and boot (username: pi. password: like2hear)
 * connect your smartphone to the raspberry wifi (SSID: liketohear-4, password: liketohear-4)
 * open browser and type http://172.24.1.1:8888
+* this installation version doesn't need to be shutdown properly, power connection can be unplugged (overlay is activated, see below how to deactivate overlay)
 
 OR (unstable app connection)
 
@@ -44,6 +45,8 @@ OR (unstable app connection)
 * Reboot
 * connect your smartphone to the raspberry wifi (SSID: liketohear-4, password: liketohear-4)
 * open browser and type http://172.24.1.1:8888
+* this installation version needs to be shutdown properly (overlay is not activated)
+
 
 ## Use installation
 Connect the hardware according to the image
