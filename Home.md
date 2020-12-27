@@ -29,7 +29,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 * write the image to sd card (e.g. using on Ubuntu `dd if=liketohear-04_shrink.img of=/dev/sdb bs=1M`)
 * plug USB stick: SanDisk Cruzer Fit USB
 * Put the SD-Card in your Raspberry Pi Model 3 and boot (username: pi. password: like2hear)
-* connect your smartphone to the raspberry wifi (SSID: liketohear-wifi-4, password: liketohear-wifi-4)
+* connect your smartphone to the raspberry wifi (SSID: like2hear-wifi-4, password: like2hear-wifi-4)
 * open browser and type http://172.24.1.1:8888
 * this installation version doesn't need to be shutdown properly, power connection can just be unplugged without damaging the installation (overlay is activated, see below "Modify the installation" how to deactivate overlay for modifications)
 
@@ -42,8 +42,8 @@ OR (unstable app connection)
 * Get the sources:  `git clone https://github.com/liketohear/liketohear'
 * Change directory to `liketohear/resources` and run `./install.sh`
 * Confirm realtime mode with jackd2
-* Reboot
-* connect your smartphone to the raspberry wifi (SSID: liketohear-4, password: liketohear-4)
+* Reboot (username: pi, password: liketohear)
+* connect your smartphone to the raspberry wifi (SSID: liketohear-wifi-2, password: liketohear-wifi-2)
 * open browser and type http://172.24.1.1:8888
 * this installation version needs to be shutdown properly (overlay is not activated)
 
@@ -83,7 +83,7 @@ Install the #liketohear extensions and control app on your Raspberry Pi:
 ## Use the app-control
 1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
 
-WLAN SSID and default password is identical (eg SSID: "liketohear-wifi-4" password: "liketohear-wifi-4" )
+WLAN SSID and default password is identical (eg SSID: "like2hear-wifi-4" password: "like2hear-wifi-4" )
 
 2. Open your Browser and connect to the webapp by typing the URL into the address line:
 > http://172.24.1.1:8888
