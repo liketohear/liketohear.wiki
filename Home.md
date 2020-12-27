@@ -68,18 +68,6 @@ Connect the hardware according to the image
   * Multi-band dynamic compression
     * The default calibration assumes a pre-amplification of 36 dB. The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL. The simple default openMHA configuration loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
 
-## Installation #liketohear extensions
-Install the #liketohear extensions and control app on your Raspberry Pi:
-1. Plug in your USB-stick (otherwise the app won't work)
-1. Connect your Raspberry Pi to the internet. 
-1. Clone the liketohear-directory from github into the first layer of your Raspberry file system:
-> git clone https://github.com/liketohear/liketohear
-4. Navigate to the folder
-> cd liketohear/resources
-5. Execute install.sh (please note: DON'T execute as root, means do NOT use "sudo")
-> ./install.sh
-6. Confirm restarting the Raspberry Pi
-
 ## Use the app-control
 1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
 
