@@ -23,11 +23,29 @@ Hearing aids are medical products! You use these instructions and the software a
 Please read about the consequences of noise induced hearing loss before proceeding to the fun part: (https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Image download and installation
-The #liketohear installation needs to be done in two steps:
-1. Download and install [SD-card image (version 2.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.0.img.xz). The image includes with the Linux-Distribution Raspbian 7 with the Stretch release and the [openMHA version 4.8.1.](https://github.com/HoerTech-gGmbH/openMHA/releases/tag/v4.8.1)
-1. Boot SD-card, download and install [#liketohear web app control and logging extensions](https://github.com/liketohear/liketohear). 
 
-## Installation SD-card image
+# Installing
+* Download sd card image [here] (https://seafile.idmt.fraunhofer.de/f/c1def76f9ab04495b421/?dl=1)
+* write the image to sd card (e.g. using on Ubuntu `dd if=liketohear-04_shrink.img of=/dev/sdb bs=1M`)
+* plug USB stick: SanDisk Cruzer Fit USB
+* Put the SD-Card in your Raspberry Pi Model 3 and boot (username: pi. password: like2hear)
+* connect your smartphone to the raspberry wifi (SSID: liketohear-4, password: liketohear-4)
+* open browser and type http://172.24.1.1:8888
+
+OR (unstable app connection)
+
+* Download the raspbian buster distribution [here](https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2020-08-24/2020-08-20-raspios-buster-armhf-lite.zip):
+* Unzip and write the image to sd card (e.g. using `dd if=2020-08-20-raspios-buster-armhf-lite.img of=/dev/sdb bs=1M` )
+* Put the SD-Card in your Raspberry Pi Model 3 or higher and connect ethernet 
+* Boot (default username: pi, password: raspberry) and install git (`sudo apt-get install git`)
+* Get the sources:  `git clone https://github.com/liketohear/liketohear'
+* Change directory to `liketohear/resources` and run `./install.sh`
+* Confirm realtime mode with jackd2
+* Reboot
+* connect your smartphone to the raspberry wifi (SSID: liketohear-4, password: liketohear-4)
+* open browser and type http://172.24.1.1:8888
+
+## Use installation
 Connect the hardware according to the image
 * Turn fully to the right all knobs of the sound card
 * Download, extract, and copy the image to the SD card ([This resource](https://www.raspberrypi.org/documentation/installation/installing-images/) explains how to install the downloaded SD-card-image on the SD-card.)
@@ -62,9 +80,7 @@ Install the #liketohear extensions and control app on your Raspberry Pi:
 ## Use the app-control
 1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
 
-Default WLAN SSID "openMHA-wifi"
-
-Default password "openmha-wifi"
+WLAN SSID and default password is identical
 
 2. Open your Browser and connect to the webapp by typing the URL into the address line:
 > http://172.24.1.1:8888
