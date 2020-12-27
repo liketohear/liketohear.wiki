@@ -83,7 +83,7 @@ Install the #liketohear extensions and control app on your Raspberry Pi:
 ## Use the app-control
 1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
 
-WLAN SSID and default password is identical
+WLAN SSID and default password is identical (eg SSID: "liketohear-wifi-4" password: "liketohear-wifi-4" )
 
 2. Open your Browser and connect to the webapp by typing the URL into the address line:
 > http://172.24.1.1:8888
