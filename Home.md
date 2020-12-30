@@ -10,7 +10,7 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. [Audioinjector.net](http://www.audioinjector.net/rpi-hat) (stereo) £17.50(w/o shipping) [~20€](http://shop.audioinjector.net/detail/sound_card/Stereo+Raspberry+pi+sound+card)
 1. [Raspberry Pi 3 model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ~35€
 1. [SanDisk Ultra 32Gb microSDHC UHS-I](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) card ~20€
-1. [Terratek Powerbank P100](https://www.terratec.de/details.php?artnr=282268) ~25€
+1. [Terratec Powerbank P100](https://www.terratec.de/details.php?artnr=282268) ~25€
 1. Belt bag ~15€
 1. USB stick: SanDisk Cruzer Fit USB 8GB ~5€
 1. Total: approximately 250€ plus shipping
