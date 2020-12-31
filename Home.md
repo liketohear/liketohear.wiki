@@ -12,7 +12,7 @@ The Hardware list is taken over from [A mobile hearing aid prototype based on op
 1. [SanDisk Ultra 32Gb microSDHC UHS-I](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) card ~20€
 1. [Terratec Powerbank P100](https://www.terratec.de/details.php?artnr=282268) ~25€
 1. Belt bag ~15€
-1. USB stick: SanDisk Cruzer Fit USB 8GB ~5€
+1. USB stick, please use this model: SanDisk Cruzer Fit USB 8GB (other usb stick won't work) ~5€
 1. Total: approximately 250€ plus shipping
 
 <img src="https://user-images.githubusercontent.com/10296132/103158804-75c4ee80-47c2-11eb-974d-b154d96e24b3.jpg" width=80%>
