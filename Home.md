@@ -69,6 +69,9 @@ Connect the hardware according to the image
     * The default calibration assumes a pre-amplification of 36 dB. The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL. The simple default openMHA configuration loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
 
 ## Use the app-control
+
+[Video demonstration of the app control](https://youtu.be/ZaqbQ5l4h6E)
+
 1. Connect your device (eg smartphone, tablet, laptop) to the WLAN of the Raspberry Pi. 
 
 WLAN SSID and default password is identical (eg SSID: "like2hear-wifi-4" password: "like2hear-wifi-4" )
